@@ -1,5 +1,4 @@
-'''
-CLASS deep diving
+'''CLASS deep diving
 (1) ENCAPSULATION
 (2) INHERITENCE
 (3) POLIMORPHISM
